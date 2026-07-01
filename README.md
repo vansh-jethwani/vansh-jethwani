@@ -105,8 +105,8 @@ A full-stack real-time chat platform built using the MERN stack.
 
 React.js | Node.js | Express.js | MongoDB | Socket.io | Clerk | ImageKit
 
-🔗 **Repository:** Add your Lark GitHub link here  
-🔗 **Live Demo:** Add your Lark live link here
+🔗 **Repository:** https://github.com/vansh-jethwani/Lark
+🔗 **Live Demo:** https://lark-rxey.onrender.com/
 
 ---
 
@@ -128,8 +128,8 @@ A full-stack pet care and community platform connecting pet owners, veterinarian
 
 React.js | TypeScript | Node.js | Express.js | MongoDB | Clerk | Tailwind CSS
 
-🔗 **Repository:** Add your PetMatch GitHub link here  
-🔗 **Live Demo:** Add your PetMatch live link here
+🔗 **Repository:** https://github.com/vansh-jethwani/PetMatch 
+🔗 **Live Demo:** https://petmatch-ek5w.onrender.com/
 
 ---
 
