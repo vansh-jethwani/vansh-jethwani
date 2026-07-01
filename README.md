@@ -10,15 +10,15 @@ Building scalable web applications and continuously improving through Data Struc
 
 <p align="center">
 
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=for-the-badge">
+<a href="https://github.com/vansh-jethwani">
+<img src="https://img.shields.io/github/followers/vansh-jethwani?label=Followers&style=for-the-badge">
 </a>
 
-<a href="https://github.com/YOUR_USERNAME?tab=repositories">
+<a href="https://github.com/vansh-jethwani?tab=repositories">
 <img src="https://img.shields.io/badge/Projects-View-blue?style=for-the-badge">
 </a>
 
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<a href="https://linkedin.com/in/vansh-jethwani-641154334">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin">
 </a>
 
@@ -144,15 +144,15 @@ React • TypeScript • Node.js • Express • MongoDB
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=vansh-jethwani&show_icons=true&theme=github_dark&hide_border=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vansh-jethwani&layout=compact&theme=github_dark&hide_border=true"/>
 
 </p>
 
 <p align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=github-dark-blue&hide_border=true"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=vansh-jethwani&theme=github-dark-blue&hide_border=true"/>
 
 </p>
 
@@ -162,7 +162,7 @@ React • TypeScript • Node.js • Express • MongoDB
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-dark"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vansh-jethwani&theme=github-dark"/>
 
 </p>
 
@@ -172,15 +172,16 @@ React • TypeScript • Node.js • Express • MongoDB
 
 <p>
 
-<a href="https://leetcode.com/YOUR_USERNAME">
+<a href="https://leetcode.com/Vansh__896">
 <img src="https://skillicons.dev/icons?i=leetcode" width="48">
 </a>
 
-<a href="https://codeforces.com/profile/YOUR_USERNAME">
+<a href="https://codeforces.com/profile/
+vansh_jethwani">
 <img src="https://cdn.simpleicons.org/codeforces"/>
 </a>
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/vansh-jethwani">
 <img src="https://skillicons.dev/icons?i=github" width="48">
 </a>
 
@@ -196,7 +197,7 @@ React • TypeScript • Node.js • Express • MongoDB
 <img src="https://skillicons.dev/icons?i=gmail"/>
 </a>
 
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<a href="https://linkedin.com/in/vansh-jethwani-641154334">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
@@ -206,6 +207,6 @@ React • TypeScript • Node.js • Express • MongoDB
 
 <p align="center">
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square"/>
+<img src="https://komarev.com/ghpvc/?username=vansh-jethwani&style=flat-square"/>
 
 </p>
